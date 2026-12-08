@@ -1,18 +1,23 @@
-<!-- KHUMO MACHOGA — GITHUB PROFILE README -->
+<!-- Khumo Machoga | Developer Portfolio -->
 
-<h1 align="center">Khumo Machoga</h1>
+<div align="center">
 
-<p align="center">
-  <em>Application Development + Software, technology & everything in between.</em>
-</p>
+<img width="100%" alt="Khumo Machoga header" src="https://capsule-render.vercel.app/api?type=rect&color=0:321D29,50:713B50,100:A66B78&height=200&section=header&text=Khumo%20Machoga&fontSize=44&fontColor=F1EAE2&fontAlignY=40&desc=Software%20Development%20%7C%20Application%20Development%20%7C%20Technology&descAlignY=62&descSize=15&descColor=D8B7AE&animation=fadeIn" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/South%20Africa-713B50?style=flat-square" />
-  <a href="https://github.com/MachogaKhumo">
-    <img src="https://img.shields.io/badge/GitHub-MachogaKhumo-713B50?style=flat-square&logo=github&logoColor=F1EAE2" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-713B50?style=flat-square" />
-</p>
+<p><i>Creating with purpose. Building with curiosity.</i></p>
+
+<a href="https://github.com/MachogaKhumo">
+  <img src="https://img.shields.io/badge/GitHub-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2" />
+</a>
+<a href="mailto:khumo.machoga13@gmail.com">
+  <img src="https://img.shields.io/badge/Email-713B50?style=for-the-badge&logo=gmail&logoColor=F1EAE2" />
+</a>
+
+<a href="https://www.linkedin.com/in/khumo-machoga-371a65308/">
+  <img src="https://img.shields.io/badge/LinkedIn-713B50?style=for-the-badge&logo=linkedin&logoColor=F1EAE2" />
+</a>
+
+</div>
 
 ---
 
@@ -20,15 +25,18 @@
 
 Hi, I'm Khumo!
 
-My background is in Computer and Information Sciences, specialising in Application Development.
+I'm a Computer and Information Sciences student specialising in Application Development at Emeris (formerly IIE MSA), with an interest in building practical, scalable software solutions.
 
-I enjoy exploring both the technical and practical sides of technology, from building and testing applications to understanding how different components come together to form complete systems.
+I enjoy exploring different areas of development, from designing responsive web applications and developing backend systems to working with databases, cloud services and mobile technologies.
+
+I particularly enjoy understanding how different technologies work together to create complete applications, solving technical challenges and continuously expanding my development skills.
 
 - Based in South Africa
-- Currently an Application Development student at Emeris
+- Studying towards a Bachelor of Computer and Information Sciences in Application Development
 - Interested in full-stack and software development
-- Experience in front-end web development, backend systems and mobile applications
-- Always learning something new
+- Experience in front-end web development and system maintenance
+- Exploring cloud development, mobile applications and software architecture
+- Always learning, experimenting and building something new
 
 ---
 
@@ -36,113 +44,106 @@ I enjoy exploring both the technical and practical sides of technology, from bui
 
 ### Programming Languages
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-713B50?style=for-the-badge&logo=csharp&logoColor=F1EAE2" />
-  <img src="https://img.shields.io/badge/Java-713B50?style=for-the-badge&logo=openjdk&logoColor=F1EAE2" />
-  <img src="https://img.shields.io/badge/Kotlin-713B50?style=for-the-badge&logo=kotlin&logoColor=F1EAE2" />
-</p>
+<img src="https://skillicons.dev/icons?i=cs,java,kotlin,html,css&theme=light" />
 
-### Web Development
+### Web & Application Development
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-713B50?style=for-the-badge&logo=html5&logoColor=F1EAE2" />
-  <img src="https://img.shields.io/badge/CSS3-713B50?style=for-the-badge&logo=css3&logoColor=F1EAE2" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-321D29?style=for-the-badge&logo=dotnet&logoColor=D8B7AE" />
-</p>
+<img src="https://skillicons.dev/icons?i=dotnet,bootstrap,androidstudio&theme=light" />
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-713B50?style=flat-square)
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-A66B78?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-713B50?style=flat-square)
+![Blazor](https://img.shields.io/badge/Blazor-713B50?style=flat-square)
 
 ### Cloud & Databases
 
-<p>
-  <img src="https://img.shields.io/badge/SQL%20Server-A66B78?style=for-the-badge&logo=microsoftsqlserver&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Azure-A66B78?style=for-the-badge&logo=microsoftazure&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Firebase-321D29?style=for-the-badge&logo=firebase&logoColor=D8B7AE" />
-</p>
+<img src="https://skillicons.dev/icons?i=azure,firebase&theme=light" />
+
+![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-713B50?style=flat-square)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-A66B78?style=flat-square)
+![Azure Functions](https://img.shields.io/badge/Azure_Functions-713B50?style=flat-square)
+![Azure Blob Storage](https://img.shields.io/badge/Azure_Blob_Storage-A66B78?style=flat-square)
+![Room Database](https://img.shields.io/badge/Room_Database-713B50?style=flat-square)
 
 ### Tools & Platforms
 
-<p>
-  <img src="https://img.shields.io/badge/Git-713B50?style=for-the-badge&logo=git&logoColor=F1EAE2" />
-  <img src="https://img.shields.io/badge/GitHub-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2" />
-  <img src="https://img.shields.io/badge/VS%20Code-713B50?style=for-the-badge&logo=visualstudiocode&logoColor=F1EAE2" />
-  <img src="https://img.shields.io/badge/Visual%20Studio-713B50?style=for-the-badge&logo=visualstudio&logoColor=F1EAE2" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio&theme=light" />
 
 ### Other Areas
 
-<p>
-  <img src="https://img.shields.io/badge/Android-321D29?style=for-the-badge&logo=android&logoColor=D8B7AE" />
-  <img src="https://img.shields.io/badge/Room%20Database-A66B78?style=for-the-badge&logo=android&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/.NET-321D29?style=for-the-badge&logo=dotnet&logoColor=D8B7AE" />
-</p>
+![Object Oriented Programming](https://img.shields.io/badge/Object_Oriented_Programming-713B50?style=flat-square)
+![Data Structures](https://img.shields.io/badge/Data_Structures-A66B78?style=flat-square)
+![Database Design](https://img.shields.io/badge/Database_Design-713B50?style=flat-square)
+![IoT Development](https://img.shields.io/badge/IoT_Development-A66B78?style=flat-square)
+![Cloud Integration](https://img.shields.io/badge/Cloud_Integration-713B50?style=flat-square)
+![UI/UX Design](https://img.shields.io/badge/UI_UX_Design-A66B78?style=flat-square)
 
 ---
 
 ## ✧ Selected Projects
 
-A collection of applications developed throughout my studies.
+A collection of academic, collaborative and application development projects.
 
-| Project | Description | Tech |
+| Project | Description | Technologies |
 | :--- | :--- | :--- |
-| **Smart-X IoT Mesh Ecosystem** | IoT telemetry and predictive gateway ecosystem with authentication and real-time processing. | .NET, C#, Firebase, ESP32 |
-| **ABC Retail** | Cloud-integrated retail management application with product storage and order processing. | ASP.NET Core, Azure Functions, SQL Server |
-| **Contract Monthly Claim System** | Role-based claim management system with automated calculations and approval workflows. | ASP.NET Core MVC, C#, SQL Server |
-| **Newton House Student Intranet** | Student intranet solution with a structured database and web application architecture. | ASP.NET Core, EF Core, SQL Server, Azure |
-| **BudgetTrack+** | Android budgeting application for managing and tracking personal finances. | Kotlin, Android, Room Database |
-| **StudentConnect** | Student and parent communication portal concept. | Mobile development, UI/UX design |
+| [![Smart-X](https://img.shields.io/badge/Smart--X_IoT_Ecosystem-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | IoT telemetry ecosystem featuring authentication, real-time processing, data structures and predictive functionality. | C#, .NET, Firebase, ESP32 |
+| [![ABC Retail](https://img.shields.io/badge/ABC_Retail-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Cloud-integrated retail application featuring product management, Azure storage, order processing and database integration. | ASP.NET Core MVC, Azure Functions, SQL Server |
+| [![CMCS](https://img.shields.io/badge/Contract_Monthly_Claim_System-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Role-based claim management application with automated claim calculations, validation and approval workflows. | C#, ASP.NET Core MVC, SQL Server |
+| [![Newton House](https://img.shields.io/badge/Newton_House_Intranet-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Student intranet solution with a multi-layered application structure, database integration and cloud deployment architecture. | ASP.NET Core, Entity Framework Core, SQL Server, Azure |
+| [![BudgetTrack+](https://img.shields.io/badge/BudgetTrack%2B-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Android budgeting application designed to help users manage personal finances and track expenses. | Kotlin, Android, Room Database |
+| [![HustleHub+](https://img.shields.io/badge/HustleHub%2B-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Collaborative gig marketplace application involving booking workflows, transaction handling and application security. | Web Development, REST APIs, Database Systems |
 
-> More projects will be added as I organise my university portfolio.
+More projects and independent development work will be added as my portfolio grows.
 
 ---
 
 ## ୨୧ Experience
 
-### Currently Working On
+### Front-end Web Developer
 
-**Front-end Web Developer — Universal Air Evac**
+**Universal Air Evac**
 
 *June 2025 – Present*
 
-Supporting the development and maintenance of responsive web experiences through:
-
-- Developing and maintaining responsive web interfaces
-- Assisting with website and system maintenance
-- Working with custom CMS solutions and SuiteCRM
-- Improving usability and functionality across digital platforms
-
-### Previous Experience
-
-Role | Organisation | Period
-:--- | :--- | :---
-Front-end Web Developer | Universal Air Evac | Jun 2025 – Present
+- Develop and maintain responsive websites and web experiences.
+- Assist with website and system maintenance.
+- Work with custom content management solutions.
+- Support the maintenance and configuration of SuiteCRM.
+- Contribute to improving website functionality and usability.
 
 ---
 
-## ✦ Education & Recognition
+## ✦ Education
 
 **Bachelor of Computer and Information Sciences in Application Development**
 
 Emeris (formerly IIE MSA) | 2024 – 2026
 
-Areas of focus:
-
-- Application development
+- Application and software development
 - Web and backend development
 - Mobile application development
-- Database systems
+- Database design and management
+- Cloud application development
 - Software engineering
 
 ---
 
 ## Let's Connect ♡
 
-<p>
-  <a href="https://github.com/MachogaKhumo">
-    <img src="https://img.shields.io/badge/GitHub-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2" />
-  </a>
-  <!-- Add your LinkedIn URL -->
-  <!-- Add your professional email address -->
-</p>
+<div align="center">
 
-<p align="center">
-  <em>Thanks for stopping by. I'm glad you're here! ♡</em>
-</p>
+I'm always interested in connecting with fellow developers, learning new technologies and exploring opportunities to grow within the software development industry.
+
+
+<br />
+
+<i>Thanks for stopping by. I'm glad you're here! ♡</i>
+
+<br />
+
+<a href="https://github.com/MachogaKhumo">
+  <img src="https://img.shields.io/badge/GitHub-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2" />
+
+<img width="100%" alt="Burgundy footer" src="https://capsule-render.vercel.app/api?type=rect&color=0:321D29,50:713B50,100:A66B78&height=100&section=footer" />
+
+</div>
