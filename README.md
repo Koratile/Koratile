@@ -6,9 +6,6 @@
 
 <p><i>Creating with purpose. Building with curiosity.</i></p>
 
-<a href="https://github.com/MachogaKhumo">
-  <img src="https://img.shields.io/badge/GitHub-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2" />
-</a>
 <a href="mailto:khumo.machoga13@gmail.com">
   <img src="https://img.shields.io/badge/Email-713B50?style=for-the-badge&logo=gmail&logoColor=F1EAE2" />
 </a>
@@ -86,12 +83,12 @@ A collection of academic, collaborative and application development projects.
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| [![Smart-X](https://img.shields.io/badge/Smart--X_IoT_Ecosystem-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | IoT telemetry ecosystem featuring authentication, real-time processing, data structures and predictive functionality. | C#, .NET, Firebase, ESP32 |
-| [![ABC Retail](https://img.shields.io/badge/ABC_Retail-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Cloud-integrated retail application featuring product management, Azure storage, order processing and database integration. | ASP.NET Core MVC, Azure Functions, SQL Server |
-| [![CMCS](https://img.shields.io/badge/Contract_Monthly_Claim_System-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Role-based claim management application with automated claim calculations, validation and approval workflows. | C#, ASP.NET Core MVC, SQL Server |
-| [![Newton House](https://img.shields.io/badge/Newton_House_Intranet-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Student intranet solution with a multi-layered application structure, database integration and cloud deployment architecture. | ASP.NET Core, Entity Framework Core, SQL Server, Azure |
-| [![BudgetTrack+](https://img.shields.io/badge/BudgetTrack%2B-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Android budgeting application designed to help users manage personal finances and track expenses. | Kotlin, Android, Room Database |
-| [![HustleHub+](https://img.shields.io/badge/HustleHub%2B-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/MachogaKhumo) | Collaborative gig marketplace application involving booking workflows, transaction handling and application security. | Web Development, REST APIs, Database Systems |
+| [![Smart-X](https://img.shields.io/badge/Smart--X_IoT_Ecosystem-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/Koratile) | IoT telemetry ecosystem featuring authentication, real-time processing, data structures and predictive functionality. | C#, .NET, Firebase, ESP32 |
+| [![ABC Retail](https://img.shields.io/badge/ABC_Retail-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/Koratile) | Cloud-integrated retail application featuring product management, Azure storage, order processing and database integration. | ASP.NET Core MVC, Azure Functions, SQL Server |
+| [![CMCS](https://img.shields.io/badge/Contract_Monthly_Claim_System-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/Koratile) | Role-based claim management application with automated claim calculations, validation and approval workflows. | C#, ASP.NET Core MVC, SQL Server |
+| [![Newton House](https://img.shields.io/badge/Newton_House_Intranet-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/Koratile) | Student intranet solution with a multi-layered application structure, database integration and cloud deployment architecture. | ASP.NET Core, Entity Framework Core, SQL Server, Azure |
+| [![BudgetTrack+](https://img.shields.io/badge/BudgetTrack%2B-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/Koratile) | Android budgeting application designed to help users manage personal finances and track expenses. | Kotlin, Android, Room Database |
+| [![HustleHub+](https://img.shields.io/badge/HustleHub%2B-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2)](https://github.com/Koratile) | Collaborative gig marketplace application involving booking workflows, transaction handling and application security. | Web Development, REST APIs, Database Systems |
 
 More projects and independent development work will be added as my portfolio grows.
 
@@ -128,21 +125,41 @@ Emeris (formerly IIE MSA) | 2024 – 2026
 
 ---
 
+## ♡ GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Koratile&show_icons=true&hide_border=true&bg_color=321D29&title_color=D8B7AE&icon_color=A66B78&text_color=F1EAE2&include_all_commits=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Koratile&layout=compact&hide_border=true&bg_color=321D29&title_color=D8B7AE&text_color=F1EAE2" />
+
+</div>
+
+---
+
 ## Let's Connect ♡
 
 <div align="center">
 
 I'm always interested in connecting with fellow developers, learning new technologies and exploring opportunities to grow within the software development industry.
 
+<br /><br />
 
-<br />
+<a href="https://github.com/Koratile">
+  <img src="https://img.shields.io/badge/GitHub-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2" />
+</a>
+<a href="https://www.linkedin.com/in/khumo-machoga-371a65308/">
+  <img src="https://img.shields.io/badge/LinkedIn-713B50?style=for-the-badge&logo=linkedin&logoColor=F1EAE2" />
+</a>
+<a href="mailto:khumo.machoga13@gmail.com">
+  <img src="https://img.shields.io/badge/Email-713B50?style=for-the-badge&logo=gmail&logoColor=F1EAE2" />
+</a>
+
+<br /><br />
 
 <i>Thanks for stopping by. I'm glad you're here! ♡</i>
 
-<br />
-
-<a href="https://github.com/MachogaKhumo">
-  <img src="https://img.shields.io/badge/GitHub-713B50?style=for-the-badge&logo=github&logoColor=F1EAE2" />
+<br /><br />
 
 <img width="100%" alt="Burgundy footer" src="https://capsule-render.vercel.app/api?type=rect&color=0:321D29,50:713B50,100:A66B78&height=100&section=footer" />
 
